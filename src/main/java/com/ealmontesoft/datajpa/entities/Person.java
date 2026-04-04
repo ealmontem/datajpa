@@ -61,4 +61,9 @@ public class Person {
     public void setProgrammingLanguage(String programmingLanguage) {
         this.programmingLanguage = programmingLanguage;
     }
+
+    @Override
+    public String toString() {
+        return "Person [id=" + id + ", name=" + name + ", lastName=" + lastName + ", programmingLanguage=" + programmingLanguage + "]";
+    }
 }

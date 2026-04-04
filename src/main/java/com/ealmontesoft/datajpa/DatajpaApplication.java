@@ -22,13 +22,12 @@ public class DatajpaApplication  implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
 
-      List<Person> persons = (List<Person>) personRepository.findAll();
-
-      persons.forEach(System.out::println);
-
-
-
-
+      //List<Person> persons = (List<Person>) personRepository.findAll();
+       // List<Person> persons = (List<Person>) personRepository.findByProgrammingLanguage("Java");
+      // List<Person> persons = (List<Person>) personRepository.findByLastName("Doe");
+      //  List<Person> persons = (List<Person>) personRepository.buscarByProgrammingLanguage("andres","Java");
+        List<Person> persons = (List<Person>) personRepository.buscarPorProgrammingLanguageYLastName("Java", "guzman");
+       persons.forEach(System.out::println);
 
     }
 }
