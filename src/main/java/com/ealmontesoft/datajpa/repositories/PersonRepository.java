@@ -18,8 +18,8 @@ public interface PersonRepository extends CrudRepository<Person, Long> {
     @Query("SELECT p FROM Person p WHERE p.programmingLanguage = :programmingLanguage AND p.lastName = :lastName")
     List<Person> buscarByProgrammingLanguage(String programmingLanguage, String lastName);
 
-    @Query("SELECT p.name, p.programmingLanguage FROM Person p WHERE p.programmingLanguage = :programmingLanguage AND p.name = :name")
-    List<Object[]> obtenerPersonData(String programmingLanguage, String name);
+    @Query("SELECT p.name, p.programmingLanguage FROM Person p WHERE p.programmingLanguage = :programmingLanguage AND p.lastName = :lastName")
+    List<Object[]> obtenerPersonData(String programmingLanguage, String lastName);
 
 
 

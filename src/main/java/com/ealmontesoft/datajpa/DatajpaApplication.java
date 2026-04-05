@@ -23,7 +23,7 @@ public class DatajpaApplication  implements CommandLineRunner {
     public void run(String... args) throws Exception {
 
         //List<Person> persons = personRepository.findByProgrammingLanguageAndLastName("Java", "guzman");
-        List<Object[]> persons = personRepository.obtenerPersonData("Java","andres");
+        List<Object[]> persons = personRepository.obtenerPersonData("Java","guzman");
         persons.forEach(persona -> System.out.println(persona[0] + " es un experto en " + persona[1]));
 
     }
