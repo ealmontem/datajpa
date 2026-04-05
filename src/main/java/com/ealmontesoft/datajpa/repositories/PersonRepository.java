@@ -10,14 +10,15 @@ import java.util.List;
 public interface PersonRepository extends CrudRepository<Person, Long> {
 
 
-    List<Person> findByProgrammingLanguage(String programmingLanguage);
-    List<Person> findByLastName(String lastName);
+//    List<Person> findByProgrammingLanguage(String programmingLanguage);
+//    List<Person> findByLastName(String lastName);
 
-    @Query("SELECT p FROM Person p WHERE p.name = :name AND p.programmingLanguage = :programmingLanguage")
-    List<Person> buscarByProgrammingLanguage(String name, String programmingLanguage);
+    List<Person> findByProgrammingLanguageAndLastName(String programmingLanguage, String lastName);
 
     @Query("SELECT p FROM Person p WHERE p.programmingLanguage = :programmingLanguage AND p.lastName = :lastName")
-    List<Person> buscarPorProgrammingLanguageYLastName(String programmingLanguage, String lastName);
+    List<Person> buscarByProgrammingLanguage(String programmingLanguage, String lastName);
+
+
 
 
 }

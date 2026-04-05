@@ -26,8 +26,9 @@ public class DatajpaApplication  implements CommandLineRunner {
        // List<Person> persons = (List<Person>) personRepository.findByProgrammingLanguage("Java");
       // List<Person> persons = (List<Person>) personRepository.findByLastName("Doe");
       //  List<Person> persons = (List<Person>) personRepository.buscarByProgrammingLanguage("andres","Java");
-        List<Person> persons = (List<Person>) personRepository.buscarPorProgrammingLanguageYLastName("Java", "guzman");
-       persons.forEach(System.out::println);
+        //List<Person> persons = (List<Person>) personRepository.buscarByProgrammingLanguage("Java","guzman");
+        List<Person> persons = personRepository.findByProgrammingLanguageAndLastName("Java", "guzman");
+       persons.forEach(persona -> System.out.println(persona.getName() + " " + persona.getLastName()));
 
     }
 }
