@@ -40,7 +40,7 @@ public class DatajpaApplication  implements CommandLineRunner {
         //personRepository.findOneName("John").ifPresent(System.out::println);
         //personRepository.findOneLikeName("Ma").ifPresent(System.out::println);
         //personRepository.findByName("Maria").ifPresent(System.out::println);
-        personRepository.findByNameContaining("Maria").ifPresent(System.out::println);
+        personRepository.findByNameContaining("hn").ifPresent(System.out::println);
 
     }
 
